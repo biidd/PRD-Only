@@ -1,31 +1,36 @@
-# Changelog
+# Catatan Perubahan
 
-All notable changes to this project will be documented in this file.
+## [0.3.0] - Penyesuaian Tampilan Prototipe
 
-## [0.2.0] - Direct QRIS Access Prototype
+### Diubah
+- Mengubah tampilan halaman masuk agar menyerupai referensi visual SeaBank.
+- Menambahkan akses langsung ke pemindai QRIS dari halaman masuk tanpa memasukkan PIN atau login.
+- Menyesuaikan konsep kebutuhan produk dan alur pengguna dengan akses QRIS langsung.
 
-### Changed
-- Revised the product concept so the QRIS scanner can be opened directly from the login page without entering a PIN or logging in.
-- Updated the login page concept to a mobile-oriented banking-style layout based on the supplied visual reference.
-- Revised functional requirements, UX requirements, user stories, user flow, scope, and success criteria to match direct scanner access.
+## [0.2.0] - Akses QRIS Langsung
 
-### Clarified
-- QRIS scanning and transaction results are simulations only.
-- The prototype does not use a real camera, authenticate a real SeaBank account, or process payments.
-- Source code and deployment have not yet been verified in this repository.
+### Diubah
+- Mengubah alur agar halaman pemindai QRIS dapat dibuka langsung dari halaman masuk.
+- Menghapus kewajiban login atau PIN sebelum membuka pemindai QRIS pada prototipe.
+- Menyesuaikan kebutuhan fungsional, kebutuhan UX, user stories, alur pengguna, ruang lingkup, dan kriteria keberhasilan.
 
-## [0.1.0] - Initial Requirements
+### Diperjelas
+- Pemindaian QRIS dan hasil transaksi hanya berupa simulasi.
+- Prototipe tidak menggunakan kamera sungguhan, tidak mengautentikasi akun SeaBank, dan tidak memproses pembayaran.
+- Source code dan deployment belum diverifikasi tersedia di repository.
 
-### Added
-- Defined the QRIS Quick Access product concept.
-- Documented the problem statement and product goals.
-- Identified initial user needs.
-- Defined functional requirements.
-- Defined UX requirements and priorities.
-- Created initial user stories.
-- Defined the initial user flow.
-- Established project scope and limitations.
+## [0.1.0] - Penyusunan Kebutuhan Awal
 
-### Notes
-- The initial PRD proposed authentication before scanner access.
-- This requirement was revised in version 0.2.0 following the user's clarified prototype flow.
+### Ditambahkan
+- Konsep produk QRIS Quick Access.
+- Pernyataan masalah dan tujuan produk.
+- Kebutuhan pengguna.
+- Kebutuhan fungsional.
+- Kebutuhan UX beserta prioritas.
+- User stories.
+- Alur awal pengguna.
+- Ruang lingkup dan batasan proyek.
+
+### Catatan
+- PRD awal mengusulkan autentikasi sebelum pemindai QRIS dapat diakses.
+- Ketentuan tersebut diubah pada versi 0.2.0 setelah alur prototipe diperjelas.
