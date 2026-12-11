@@ -3,9 +3,10 @@
 ## [0.3.0] - Penyesuaian Tampilan Prototipe
 
 ### Diubah
-- Mengubah tampilan halaman masuk agar menyerupai referensi visual SeaBank.
-- Menambahkan akses langsung ke pemindai QRIS dari halaman masuk tanpa memasukkan PIN atau login.
-- Menyesuaikan konsep kebutuhan produk dan alur pengguna dengan akses QRIS langsung.
+- Menyesuaikan tampilan halaman masuk, pemindai QRIS, dan hasil simulasi dengan tema visual SeaBank berdasarkan referensi yang diberikan.
+- Menggunakan latar putih, aksen oranye dan biru, serta tata letak yang berorientasi pada perangkat seluler.
+- Mempertahankan akses langsung ke pemindai QRIS dari halaman masuk tanpa memasukkan PIN atau login.
+- Menyesuaikan tampilan antarmuka dengan alur pengguna QRIS langsung.
 
 ## [0.2.0] - Akses QRIS Langsung
 
