@@ -1,124 +1,148 @@
 # QRIS Quick Access
 
-## 1. Product Overview
-
-**Product Name:** QRIS Quick Access  
-**Product Type:** Web Application Prototype  
+**Project Type:** PRD Only  
+**Product:** Web Application Prototype  
+**Status:** Planning and Requirements Definition  
 **Framework:** Next.js  
 **Language:** TypeScript  
 **Styling:** Tailwind CSS
 
-QRIS Quick Access merupakan prototipe aplikasi web yang dirancang berdasarkan permasalahan akses QRIS pada aplikasi SeaBank. Proyek ini berfokus pada penyediaan akses awal menuju fitur QRIS dari halaman login agar pengguna dapat memulai proses pembayaran dengan lebih praktis.
+## 1. Product Overview
 
-Aplikasi ini dikembangkan untuk kebutuhan pembelajaran UX Design dan Vibe Coding, bukan sebagai aplikasi resmi SeaBank.
+QRIS Quick Access is a web application prototype designed to explore a more practical way for users to start the QRIS payment process.
+
+The project is based on a UX research case study of the SeaBank application. The proposed solution is to provide a QRIS access button on the login page while maintaining user authentication before the QRIS scanner can be accessed.
+
+This project is an independent educational prototype. It is not an official SeaBank application and is not connected to SeaBank systems.
 
 ## 2. Background
 
-Berdasarkan hasil wawancara terhadap tiga responden, ditemukan bahwa pengguna perlu melakukan login terlebih dahulu sebelum mencari dan mengakses fitur QRIS.
+Initial interviews with three respondents identified different experiences when accessing QRIS. One respondent considered the process inconvenient because login was required before finding QRIS. Another respondent found the feature relatively understandable but needed time to become familiar with its location. A further respondent suggested making QRIS easier to access, including from the login page.
 
-Ketika aplikasi dibuka, pengguna diarahkan ke halaman login yang belum menyediakan akses QRIS. Pengguna harus menyelesaikan proses login, kemudian mencari menu QRIS pada halaman utama.
-
-Kondisi tersebut menjadi dasar pengembangan solusi berupa akses QRIS dari halaman login dengan tetap mempertahankan proses autentikasi sebelum transaksi.
+The research indicates an opportunity to improve the initial access flow to QRIS, particularly for users who want to start a payment quickly.
 
 ## 3. Problem Statement
 
-Pengguna membutuhkan proses awal akses QRIS yang lebih praktis karena saat ini mereka harus login terlebih dahulu sebelum dapat mencari menu QRIS.
+Users cannot start accessing QRIS directly from the login page in the observed SeaBank flow. They must log in first and then find the QRIS menu on the home page. This adds steps before users can begin a QRIS payment.
 
 ## 4. Product Goals
 
-1. Menyediakan akses QRIS dari halaman login.
-2. Mengurangi langkah yang diperlukan untuk memulai proses QRIS.
-3. Membuat akses QRIS mudah dikenali.
-4. Mempertahankan proses autentikasi sebelum transaksi.
-5. Menyediakan antarmuka yang sederhana dan mudah dipahami.
+1. Provide a clearly visible QRIS access button on the login page.
+2. Make the initial QRIS access flow easier to understand.
+3. Reduce unnecessary navigation before reaching the QRIS scanner.
+4. Maintain authentication before the scanner is accessible.
+5. Present clear feedback during the QRIS simulation.
 
 ## 5. Target Users
 
-Target pengguna adalah pengguna aplikasi perbankan digital yang menggunakan QRIS untuk melakukan pembayaran.
+The target users are people who use digital banking applications and have experience or interest in making payments using QRIS.
 
-Berdasarkan penelitian awal, kebutuhan yang diperhatikan terutama berasal dari pengguna yang merasa proses mencari QRIS setelah login kurang praktis dan pengguna yang membutuhkan tampilan akses yang lebih jelas.
+The initial research involved three respondents. Their experiences are not assumed to represent all SeaBank users.
 
 ## 6. User Needs
 
-1. Pengguna membutuhkan akses QRIS dari halaman login.
-2. Pengguna membutuhkan tombol QRIS yang mudah ditemukan.
-3. Pengguna membutuhkan alur akses QRIS yang lebih sederhana.
-4. Pengguna baru membutuhkan petunjuk penggunaan.
-5. Pengguna membutuhkan autentikasi yang aman sebelum transaksi.
+- Access QRIS from the login page.
+- Recognize the QRIS access button easily.
+- Follow a simple flow to reach the scanner.
+- Understand the steps through clear instructions.
+- Complete authentication before accessing the scanner.
+- Receive clear feedback after a simulated payment.
 
 ## 7. Functional Requirements
 
-| ID | Requirement |
-|---|---|
-| FR-01 | Sistem menampilkan halaman login. |
-| FR-02 | Sistem menyediakan tombol akses QRIS pada halaman login. |
-| FR-03 | Sistem mengarahkan pengguna ke autentikasi ketika tombol QRIS dipilih. |
-| FR-04 | Sistem menampilkan halaman pemindaian QRIS setelah autentikasi berhasil. |
-| FR-05 | Sistem menampilkan simulasi status transaksi. |
+| ID | Requirement | Description |
+|---|---|---|
+| FR-01 | Login Page | The application displays a login page with a QRIS access button. |
+| FR-02 | QRIS Entry | Selecting the QRIS button starts the QRIS access flow. |
+| FR-03 | Authentication | The user must complete a simulated authentication step before accessing the scanner. |
+| FR-04 | QRIS Scanner | After successful simulated authentication, the application displays a QRIS scanner prototype. |
+| FR-05 | Scan Simulation | The user can interact with a simulated QRIS scanning flow without using a real camera. |
+| FR-06 | Transaction Result | The application displays a simulated transaction result, such as success or failure. |
 
-## 8. User Experience Requirements
+## 8. UX Requirements
 
-| ID | Requirement |
-|---|---|
-| UX-01 | Akses QRIS terlihat jelas pada halaman login. |
-| UX-02 | Tombol QRIS mudah dikenali pengguna. |
-| UX-03 | Alur menuju pemindaian QRIS dibuat sederhana. |
-| UX-04 | Petunjuk penggunaan menggunakan bahasa yang mudah dipahami. |
-| UX-05 | Proses autentikasi tetap dilakukan sebelum transaksi. |
-| UX-06 | Status transaksi ditampilkan secara jelas. |
+| ID | Requirement | Priority |
+|---|---|---|
+| UX-01 | QRIS access must be clearly visible on the login page. | Must Have |
+| UX-02 | The QRIS button must be easy to recognize. | Must Have |
+| UX-03 | The flow from login page to scanner must be simple and understandable. | Must Have |
+| UX-04 | Instructions must use clear and understandable language. | Should Have |
+| UX-05 | Authentication must remain required before scanner access. | Must Have |
+| UX-06 | Simulated transaction results must be clearly presented. | Should Have |
 
 ## 9. User Stories
 
-1. As a SeaBank user, I want to access QRIS from the login page, so that I can start the QRIS payment process more easily.
+1. As a digital banking user, I want to access QRIS from the login page, so that I can start the QRIS process more easily.
 2. As a user, I want to see a clearly visible QRIS button, so that I can recognize the access quickly.
-3. As a user, I want to complete authentication before scanning QRIS, so that my account remains secure.
-4. As a new user, I want to receive simple instructions, so that I can understand how to access QRIS.
-5. As a user, I want to see the transaction status, so that I know whether the simulated payment is successful or unsuccessful.
+3. As a user, I want to complete authentication before accessing the scanner, so that the process maintains an authentication step.
+4. As a new user, I want to receive simple instructions, so that I can understand how to use the QRIS flow.
+5. As a user, I want to see a clear transaction result, so that I know the outcome of the simulation.
 
-## 10. Application Flow
+## 10. Main User Flow
 
-1. User opens the application.
-2. System displays the login page.
-3. User selects the QRIS access button.
-4. System displays the authentication page.
-5. User completes the authentication simulation.
-6. System displays the QRIS scanning page.
-7. User performs the QRIS scanning simulation.
-8. System displays the transaction status.
+1. User opens QRIS Quick Access.
+2. The application displays the login page.
+3. The user selects the QRIS access button.
+4. The application displays the authentication screen.
+5. The user completes the authentication simulation.
+6. The application displays the QRIS scanner prototype.
+7. The user performs the scanning simulation.
+8. The application displays a simulated transaction result.
 
-## 11. Scope and Limitations
+## 11. Scope
 
-### Included
-- Login interface prototype.
-- QRIS access from the login page.
-- Authentication simulation.
-- QRIS scanning interface prototype.
-- Transaction status simulation.
+### In Scope
 
-### Excluded
-- Real bank account integration.
-- Real payment processing.
-- Real QRIS settlement.
-- Access to SeaBank customer data.
-- Production banking authentication.
+- Login page prototype.
+- QRIS access button on the login page.
+- Simulated authentication.
+- QRIS scanner interface simulation.
+- Simulated scanning interaction.
+- Simulated transaction result.
+- Responsive web interface.
+
+### Out of Scope
+
+- Real SeaBank account authentication.
+- Real banking account integration.
+- Real QRIS payment processing or settlement.
+- Real customer or financial data.
+- Production banking security infrastructure.
+- Actual payment transfers.
 
 ## 12. Success Criteria
 
-1. Users can identify the QRIS access button on the login page.
-2. Users can follow the flow from login page to QRIS scanning.
-3. Authentication is required before entering the scanning interface.
-4. The transaction simulation displays a clear status.
-5. The application can be accessed through a deployed web URL.
+The prototype will be considered functionally complete when:
 
-## 13. Development Technology
+1. The QRIS access button is visible on the login page.
+2. Selecting the button opens the authentication flow.
+3. The scanner cannot be accessed before simulated authentication succeeds.
+4. The scanner simulation can be completed through the interface.
+5. A simulated transaction result is displayed clearly.
+6. The web application can be accessed through a deployment URL.
+
+## 13. Technology Stack
 
 - Next.js
 - React
 - TypeScript
 - Tailwind CSS
-- GitHub
-- Vercel
+- Git and GitHub
+- Vercel for deployment
 
-## 14. Project Status
+## 14. Research Basis and Limitations
 
-Initial product requirements drafted. Implementation and usability evaluation will be conducted in subsequent development stages.
+This product concept is based on an initial UX research activity involving three respondents, supported by the project's user research, persona, user journey, and requirements mapping.
+
+The findings are exploratory and should not be generalized to all SeaBank users. The application is a prototype for educational purposes and does not represent the actual implementation or policies of SeaBank.
+
+## 15. Project Status
+
+Current status: Product requirements defined.
+
+Next steps:
+- Create the project repository.
+- Develop the web prototype.
+- Record changes in `changelog.md`.
+- Test the main user flow.
+- Deploy the application.
