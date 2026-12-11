@@ -2,7 +2,7 @@
 
 **Jenis Proyek:** PRD Only  
 **Produk:** Prototipe Aplikasi Web  
-**Status:** Pengembangan prototipe lokal  
+**Status:** Prototipe telah di-deploy dan dapat diakses secara online  
 **Framework:** Next.js  
 **Bahasa Pemrograman:** TypeScript  
 **Styling:** Tailwind CSS
@@ -143,11 +143,23 @@ Pemindai dan hasil transaksi dalam aplikasi ini hanya berupa simulasi. Prototipe
 
 ## 15. Status Proyek
 
-Status saat ini: Halaman awal prototipe lokal telah dibuat dan alur dari halaman masuk ke pemindai telah disesuaikan agar pengguna dapat mengakses QRIS secara langsung tanpa login. Source code belum diverifikasi telah diunggah ke repository ini dan deployment belum diverifikasi.
+Status saat ini: Source code prototipe telah diunggah ke repository GitHub dan aplikasi telah berhasil melalui proses build produksi. Prototipe juga telah di-deploy ke Vercel dan dapat diakses secara online melalui tautan berikut:
 
-Tahapan selanjutnya:
-- Meninjau dan menguji halaman masuk, pemindai, dan hasil simulasi.
-- Menambahkan serta memverifikasi source code aplikasi di repository ini.
-- Memperbarui changelog seiring perkembangan implementasi.
-- Menguji alur utama pengguna.
-- Melakukan deployment aplikasi.
+- **URL Prototipe:** https://qris-quick-access.vercel.app/
+- **Repository GitHub:** https://github.com/biidd/PRD-Only
+
+Alur utama prototipe telah diuji, mulai dari halaman masuk, akses langsung ke halaman QRIS tanpa login, simulasi pemindaian, hingga halaman hasil simulasi.
+
+### Batasan Implementasi
+
+- Tombol akses QRIS dapat membuka halaman pemindai tanpa memasukkan PIN atau login.
+- Pemindaian QRIS masih berupa simulasi dan belum menggunakan kamera perangkat.
+- Informasi merchant, nominal, dan hasil transaksi merupakan data contoh.
+- Prototipe tidak terhubung dengan SeaBank, rekening bank, maupun sistem pembayaran QRIS sungguhan.
+- Status berhasil pada halaman hasil hanya menunjukkan hasil simulasi, bukan bukti pembayaran.
+
+### Tahapan Selanjutnya
+
+- Mendokumentasikan tampilan halaman masuk, pemindai QRIS, dan hasil simulasi.
+- Melengkapi dokumentasi pengujian alur utama.
+- Memastikan README dan changelog selalu sesuai dengan perkembangan proyek.
