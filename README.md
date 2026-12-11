@@ -1,153 +1,153 @@
 # QRIS Quick Access
 
-**Project Type:** PRD Only  
-**Product:** Web Application Prototype  
-**Status:** Local prototype in progress  
+**Jenis Proyek:** PRD Only  
+**Produk:** Prototipe Aplikasi Web  
+**Status:** Pengembangan prototipe lokal  
 **Framework:** Next.js  
-**Language:** TypeScript  
+**Bahasa Pemrograman:** TypeScript  
 **Styling:** Tailwind CSS
 
-## 1. Product Overview
+## 1. Gambaran Umum Produk
 
-QRIS Quick Access is an independent web application prototype that explores direct access to a QRIS scanner from a banking-style login screen.
+QRIS Quick Access merupakan prototipe aplikasi web independen yang mengeksplorasi akses langsung ke pemindai QRIS dari halaman masuk bergaya aplikasi perbankan.
 
-The project is based on a UX research case study of the SeaBank application. The proposed interface places a clearly visible QRIS access button on the login page so users can open the scanner prototype without entering a PIN or logging in.
+Proyek ini dikembangkan berdasarkan studi kasus penelitian UX pada aplikasi SeaBank. Antarmuka yang diusulkan menyediakan tombol akses QRIS yang mudah terlihat pada halaman masuk. Dengan demikian, pengguna dapat membuka halaman pemindai QRIS pada prototipe tanpa memasukkan PIN atau melakukan login.
 
-This project is an educational prototype. It is not an official SeaBank application and is not connected to SeaBank systems.
+Proyek ini merupakan prototipe untuk keperluan pendidikan. Aplikasi ini bukan aplikasi resmi SeaBank dan tidak terhubung dengan sistem SeaBank.
 
-## 2. Background
+## 2. Latar Belakang
 
-Initial interviews with three respondents identified different experiences when accessing QRIS. One respondent considered the process inconvenient because login was required before finding QRIS. Another respondent found the feature relatively understandable but needed time to become familiar with its location. A further respondent suggested making QRIS easier to access, including from the login page.
+Wawancara awal terhadap tiga responden menunjukkan pengalaman yang berbeda ketika mengakses QRIS. Salah satu responden menganggap proses tersebut kurang praktis karena harus login sebelum menemukan QRIS. Responden lainnya merasa fitur QRIS cukup mudah dipahami, tetapi membutuhkan waktu untuk mengenali letaknya. Responden ketiga menyarankan agar QRIS lebih mudah diakses, termasuk melalui halaman masuk.
 
-The findings are exploratory and based on three respondents. They are not assumed to represent all SeaBank users.
+Temuan tersebut bersifat eksploratif dan didasarkan pada tiga responden. Hasilnya tidak dapat dianggap mewakili seluruh pengguna SeaBank.
 
-## 3. Problem Statement
+## 3. Pernyataan Masalah
 
-In the observed SeaBank flow, users must log in before they can find and access QRIS from within the application. This adds steps before users can begin scanning a QRIS code.
+Pada alur SeaBank yang diamati dalam studi kasus ini, pengguna harus login terlebih dahulu sebelum menemukan dan mengakses QRIS dari dalam aplikasi. Kondisi tersebut menambah tahapan sebelum pengguna dapat mulai memindai kode QRIS.
 
-## 4. Product Goals
+## 4. Tujuan Produk
 
-1. Provide a clearly visible QRIS access button on the login page.
-2. Allow users to open the QRIS scanner prototype directly without logging in.
-3. Make the path from the login page to the scanner simple and understandable.
-4. Provide clear feedback during the scanning simulation.
-5. Demonstrate the proposed access-flow change without processing real payments.
+1. Menyediakan tombol akses QRIS yang mudah terlihat pada halaman masuk.
+2. Memungkinkan pengguna membuka prototipe pemindai QRIS secara langsung tanpa login.
+3. Membuat alur dari halaman masuk menuju pemindai menjadi sederhana dan mudah dipahami.
+4. Memberikan informasi dan umpan balik yang jelas selama simulasi pemindaian.
+5. Menunjukkan usulan perubahan alur akses tanpa memproses pembayaran sungguhan.
 
-## 5. Target Users
+## 5. Target Pengguna
 
-The target users are people who use digital banking applications and have experience or interest in making payments using QRIS.
+Target pengguna produk ini adalah orang yang menggunakan aplikasi perbankan digital serta memiliki pengalaman atau ketertarikan dalam melakukan pembayaran menggunakan QRIS.
 
-The initial research involved three respondents. Their experiences are not assumed to represent all SeaBank users.
+Penelitian awal melibatkan tiga responden. Pengalaman mereka tidak dianggap mewakili seluruh pengguna SeaBank.
 
-## 6. User Needs
+## 6. Kebutuhan Pengguna
 
-- Access the QRIS scanner from the login page.
-- Open the scanner without entering a PIN or logging in.
-- Recognize the QRIS access button easily.
-- Follow a simple flow to use the scanner prototype.
-- Receive clear feedback after a simulated scan.
+- Mengakses pemindai QRIS dari halaman masuk.
+- Membuka pemindai tanpa memasukkan PIN atau melakukan login.
+- Mengenali tombol akses QRIS dengan mudah.
+- Mengikuti alur sederhana untuk menggunakan prototipe pemindai.
+- Mendapatkan umpan balik yang jelas setelah simulasi pemindaian.
 
-## 7. Functional Requirements
+## 7. Kebutuhan Fungsional
 
-| ID | Requirement | Description |
+| ID | Kebutuhan | Deskripsi |
 |---|---|---|
-| FR-01 | Login Page | Display a banking-style login page with a clearly visible QRIS access button. |
-| FR-02 | Direct QRIS Access | Selecting the QRIS button opens the scanner page without requiring login or PIN entry. |
-| FR-03 | QRIS Scanner | Display a QRIS scanner interface prototype. |
-| FR-04 | Scan Simulation | Allow the user to simulate finding a QRIS code without using a real camera. |
-| FR-05 | Scan Feedback | Display sample merchant and amount information after the simulated scan. |
-| FR-06 | Transaction Result | Display a simulated result page. No payment or transfer is performed. |
-| FR-07 | Navigation | Allow the user to return to the login page from the scanner or result page. |
+| FR-01 | Halaman Masuk | Menampilkan halaman masuk bergaya aplikasi perbankan dengan tombol akses QRIS yang mudah terlihat. |
+| FR-02 | Akses QRIS Langsung | Ketika tombol QRIS dipilih, aplikasi membuka halaman pemindai tanpa mewajibkan login atau memasukkan PIN. |
+| FR-03 | Pemindai QRIS | Menampilkan prototipe antarmuka pemindai QRIS. |
+| FR-04 | Simulasi Pemindaian | Memungkinkan pengguna menjalankan simulasi pemindaian kode QRIS tanpa menggunakan kamera asli. |
+| FR-05 | Umpan Balik Pemindaian | Menampilkan contoh informasi merchant dan nominal setelah simulasi pemindaian. |
+| FR-06 | Hasil Transaksi | Menampilkan halaman hasil simulasi. Tidak ada pembayaran atau transfer yang dilakukan. |
+| FR-07 | Navigasi | Memungkinkan pengguna kembali ke halaman masuk dari halaman pemindai atau hasil simulasi. |
 
-## 8. UX Requirements
+## 8. Kebutuhan UX
 
-| ID | Requirement | Priority |
+| ID | Kebutuhan UX | Prioritas |
 |---|---|---|
-| UX-01 | QRIS access must be clearly visible on the login page. | Must Have |
-| UX-02 | The QRIS button must be easy to recognize and understand. | Must Have |
-| UX-03 | Selecting Buka QRIS must open the scanner directly without login. | Must Have |
-| UX-04 | The login page should use a clean, mobile-oriented layout based on the supplied visual reference. | Should Have |
-| UX-05 | Scanning instructions and feedback must use clear language. | Should Have |
-| UX-06 | The simulated result must clearly state that it is not a real payment. | Must Have |
+| UX-01 | Akses QRIS harus terlihat jelas pada halaman masuk. | Must Have |
+| UX-02 | Tombol QRIS harus mudah dikenali dan dipahami. | Must Have |
+| UX-03 | Memilih tombol Buka QRIS harus langsung membuka pemindai tanpa login. | Must Have |
+| UX-04 | Halaman masuk sebaiknya menggunakan tata letak yang bersih dan berorientasi pada perangkat seluler berdasarkan referensi visual yang diberikan. | Should Have |
+| UX-05 | Petunjuk dan umpan balik pemindaian harus menggunakan bahasa yang jelas. | Should Have |
+| UX-06 | Halaman hasil simulasi harus menyatakan dengan jelas bahwa hasil tersebut bukan pembayaran sungguhan. | Must Have |
 
 ## 9. User Stories
 
-1. As a digital banking user, I want to access QRIS from the login page, so that I can open the scanner more quickly.
-2. As a user, I want to open the scanner without entering my PIN, so that I do not need to log in just to reach the scanning interface.
-3. As a user, I want to see a clearly recognizable QRIS button, so that I can identify the feature easily.
-4. As a user, I want to receive clear feedback after a simulated scan, so that I understand what the prototype has detected.
-5. As a user, I want to see an explicit simulated transaction result, so that I do not mistake the prototype for a real payment.
+1. Sebagai pengguna aplikasi perbankan digital, saya ingin mengakses QRIS dari halaman masuk agar dapat membuka pemindai dengan lebih cepat.
+2. Sebagai pengguna, saya ingin membuka pemindai tanpa memasukkan PIN agar tidak perlu login hanya untuk mencapai antarmuka pemindaian.
+3. Sebagai pengguna, saya ingin melihat tombol QRIS yang mudah dikenali agar dapat menemukan fitur tersebut dengan mudah.
+4. Sebagai pengguna, saya ingin mendapatkan umpan balik yang jelas setelah simulasi pemindaian agar memahami informasi yang ditampilkan oleh prototipe.
+5. Sebagai pengguna, saya ingin melihat hasil transaksi simulasi yang diberi keterangan secara jelas agar tidak menganggap prototipe ini sebagai pembayaran sungguhan.
 
-## 10. Main User Flow
+## 10. Alur Utama Pengguna
 
-1. User opens QRIS Quick Access.
-2. The application displays the login page.
-3. The user selects Buka QRIS.
-4. The application opens the QRIS scanner prototype directly, without login or PIN entry.
-5. The user selects Simulasikan Pemindaian.
-6. The application displays sample QRIS merchant and amount information.
-7. The user selects Lanjutkan.
-8. The application displays a simulated result page.
-9. The user can return to the login page.
+1. Pengguna membuka QRIS Quick Access.
+2. Aplikasi menampilkan halaman masuk.
+3. Pengguna memilih tombol Buka QRIS.
+4. Aplikasi langsung membuka prototipe pemindai QRIS tanpa login atau memasukkan PIN.
+5. Pengguna memilih tombol Simulasikan Pemindaian.
+6. Aplikasi menampilkan contoh informasi merchant dan nominal QRIS.
+7. Pengguna memilih tombol Lanjutkan.
+8. Aplikasi menampilkan halaman hasil simulasi.
+9. Pengguna dapat kembali ke halaman masuk.
 
-## 11. Scope
+## 11. Ruang Lingkup
 
-### In Scope
+### Termasuk dalam Ruang Lingkup
 
-- Mobile-oriented login page prototype.
-- QRIS access button on the login page.
-- Direct navigation to the scanner without login.
-- QRIS scanner interface simulation.
-- Simulated scan interaction.
-- Sample merchant and amount display.
-- Simulated result page.
-- Navigation between prototype pages.
+- Prototipe halaman masuk yang berorientasi pada perangkat seluler.
+- Tombol akses QRIS pada halaman masuk.
+- Navigasi langsung ke halaman pemindai tanpa login.
+- Simulasi antarmuka pemindai QRIS.
+- Interaksi simulasi pemindaian.
+- Tampilan contoh informasi merchant dan nominal.
+- Halaman hasil simulasi.
+- Navigasi antarhalaman prototipe.
 
-### Out of Scope
+### Di Luar Ruang Lingkup
 
-- Real SeaBank account authentication.
-- Real banking account integration.
-- Real camera-based QRIS scanning.
-- Real QRIS payment processing or settlement.
-- Real customer or financial data.
-- Actual payment transfers.
-- Production banking security infrastructure.
+- Autentikasi akun SeaBank yang sebenarnya.
+- Integrasi dengan rekening atau sistem perbankan.
+- Pemindaian QRIS menggunakan kamera sungguhan.
+- Pemrosesan atau penyelesaian pembayaran QRIS sungguhan.
+- Penggunaan data nasabah atau data keuangan asli.
+- Transfer atau pembayaran sungguhan.
+- Infrastruktur keamanan perbankan untuk lingkungan produksi.
 
-## 12. Success Criteria
+## 12. Kriteria Keberhasilan
 
-The prototype will be considered functionally complete when:
+Prototipe dianggap memenuhi kebutuhan fungsional apabila:
 
-1. The login page displays a clearly visible Buka QRIS button.
-2. Selecting Buka QRIS opens the scanner without requiring login or PIN entry.
-3. The user can complete the scan simulation.
-4. Sample merchant and amount information is displayed.
-5. The result page clearly identifies the outcome as a simulation.
-6. The user can return to the login page.
+1. Halaman masuk menampilkan tombol Buka QRIS yang mudah terlihat.
+2. Memilih tombol Buka QRIS membuka halaman pemindai tanpa mewajibkan login atau PIN.
+3. Pengguna dapat menyelesaikan simulasi pemindaian.
+4. Contoh informasi merchant dan nominal ditampilkan.
+5. Halaman hasil menyatakan dengan jelas bahwa proses tersebut merupakan simulasi.
+6. Pengguna dapat kembali ke halaman masuk.
 
-## 13. Technology Stack
+## 13. Teknologi yang Digunakan
 
 - Next.js
 - React
 - TypeScript
 - Tailwind CSS
-- Git and GitHub
-- Vercel for deployment
+- Git dan GitHub
+- Vercel untuk deployment
 
-## 14. Research Basis and Limitations
+## 14. Dasar Penelitian dan Keterbatasan
 
-This product concept is based on an initial UX research activity involving three respondents, supported by the project's user research, persona, user journey, and requirements mapping.
+Konsep produk ini didasarkan pada kegiatan penelitian UX awal yang melibatkan tiga responden, serta didukung oleh hasil penelitian pengguna, persona, user journey, dan pemetaan kebutuhan.
 
-The findings are exploratory and should not be generalized to all SeaBank users. The direct scanner access is a proposed prototype concept, not a statement about SeaBank's actual features or security policy.
+Temuan penelitian bersifat eksploratif dan tidak dapat digeneralisasi kepada seluruh pengguna SeaBank. Usulan akses langsung ke pemindai merupakan konsep prototipe, bukan pernyataan mengenai fitur atau kebijakan keamanan aplikasi SeaBank yang sebenarnya.
 
-The scanner and transaction result are simulations. The prototype does not access a real camera, authenticate a bank account, or process payments. A real payment product would require an appropriate secure authorization and payment flow.
+Pemindai dan hasil transaksi dalam aplikasi ini hanya berupa simulasi. Prototipe tidak mengakses kamera sungguhan, tidak melakukan autentikasi rekening bank, dan tidak memproses pembayaran. Produk pembayaran sungguhan memerlukan proses otorisasi dan pembayaran yang aman serta sesuai ketentuan.
 
-## 15. Project Status
+## 15. Status Proyek
 
-Current status: Initial local prototype pages have been created and the login-to-scanner flow has been adjusted to allow direct QRIS access without login. The source code has not yet been verified as committed to this repository, and deployment has not been verified.
+Status saat ini: Halaman awal prototipe lokal telah dibuat dan alur dari halaman masuk ke pemindai telah disesuaikan agar pengguna dapat mengakses QRIS secara langsung tanpa login. Source code belum diverifikasi telah diunggah ke repository ini dan deployment belum diverifikasi.
 
-Next steps:
-- Review and test the login, scanner, and result pages.
-- Add and verify the application source code in this repository.
-- Update this changelog as implementation progresses.
-- Test the main user flow.
-- Deploy the application.
+Tahapan selanjutnya:
+- Meninjau dan menguji halaman masuk, pemindai, dan hasil simulasi.
+- Menambahkan serta memverifikasi source code aplikasi di repository ini.
+- Memperbarui changelog seiring perkembangan implementasi.
+- Menguji alur utama pengguna.
+- Melakukan deployment aplikasi.
