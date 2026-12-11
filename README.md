@@ -158,3 +158,19 @@ Alur utama prototipe telah diuji, mulai dari halaman masuk, akses langsung ke ha
 - Prototipe tidak terhubung dengan SeaBank, rekening bank, maupun sistem pembayaran QRIS sungguhan.
 - Status berhasil pada halaman hasil hanya menunjukkan hasil simulasi, bukan bukti pembayaran.
 
+
+
+## 16. Pengujian Fungsional Dasar
+
+Pengujian fungsional dasar dilakukan pada prototipe yang telah di-deploy untuk memeriksa alur utama pengguna. Pengujian ini didasarkan pada pemeriksaan langsung terhadap antarmuka dan interaksi prototipe.
+
+| ID | Skenario Pengujian | Hasil yang Diharapkan | Hasil Pengujian | Status |
+|---|---|---|---|---|
+| TC-01 | Membuka halaman aplikasi | Halaman masuk tampil normal. | Halaman masuk tampil normal. | Berhasil |
+| TC-02 | Memilih tombol Buka QRIS tanpa memasukkan PIN | Halaman pemindai QRIS terbuka langsung tanpa login. | Halaman pemindai terbuka langsung tanpa login. | Berhasil |
+| TC-03 | Menjalankan simulasi pemindaian | Informasi contoh merchant dan nominal ditampilkan. | Informasi contoh merchant dan nominal ditampilkan. | Berhasil |
+| TC-04 | Memilih tombol Lanjutkan | Halaman hasil simulasi ditampilkan. | Halaman hasil simulasi ditampilkan. | Berhasil |
+| TC-05 | Memeriksa informasi hasil transaksi | Halaman hasil menjelaskan bahwa transaksi hanya simulasi. | Keterangan simulasi ditampilkan. | Berhasil |
+| TC-06 | Kembali ke halaman masuk | Pengguna dapat kembali ke halaman masuk. | Halaman masuk berhasil dibuka kembali. | Berhasil |
+
+Seluruh enam skenario pengujian fungsional dasar yang dicantumkan di atas berhasil berdasarkan pemeriksaan prototipe oleh pengembang. Hasil ini menunjukkan bahwa alur utama yang direncanakan pada prototipe dapat dijalankan. Pengujian ini belum mencakup evaluasi usability formal, pengujian keamanan, pemindaian kamera sungguhan, maupun transaksi QRIS sebenarnya.
