@@ -1,37 +1,64 @@
-# Catatan Perubahan
+# Changelog
 
-## [0.3.0] - Penyesuaian Tampilan Prototipe
+Seluruh perubahan penting pada proyek QRIS Quick Access dicatat berdasarkan tahapan pengembangan.
 
-### Diubah
-- Menyesuaikan tampilan halaman masuk, pemindai QRIS, dan hasil simulasi dengan tema visual SeaBank berdasarkan referensi yang diberikan.
-- Menggunakan latar putih, aksen oranye dan biru, serta tata letak yang berorientasi pada perangkat seluler.
-- Mempertahankan akses langsung ke pemindai QRIS dari halaman masuk tanpa memasukkan PIN atau login.
-- Menyesuaikan tampilan antarmuka dengan alur pengguna QRIS langsung.
+## Versi 0.1.0 - Perencanaan Produk
 
-## [0.2.0] - Akses QRIS Langsung
+**Tahap: Penyusunan PRD**
 
-### Diubah
-- Mengubah alur agar halaman pemindai QRIS dapat dibuka langsung dari halaman masuk.
-- Menghapus kewajiban login atau PIN sebelum membuka pemindai QRIS pada prototipe.
-- Menyesuaikan kebutuhan fungsional, kebutuhan UX, user stories, alur pengguna, ruang lingkup, dan kriteria keberhasilan.
+- Menentukan latar belakang dan permasalahan akses QRIS.
+- Menetapkan tujuan pengembangan QRIS Quick Access.
+- Menentukan target pengguna dan kebutuhan pengguna.
+- Menyusun kebutuhan fungsional dan kebutuhan UX.
+- Menentukan ruang lingkup serta batasan prototipe.
+- Menyusun alur penggunaan aplikasi.
 
-### Diperjelas
-- Pemindaian QRIS dan hasil transaksi hanya berupa simulasi.
-- Prototipe tidak menggunakan kamera sungguhan, tidak mengautentikasi akun SeaBank, dan tidak memproses pembayaran.
-- Source code dan deployment belum diverifikasi tersedia di repository.
+## Versi 0.2.0 - Pengembangan Halaman Login
 
-## [0.1.0] - Penyusunan Kebutuhan Awal
+**Tahap: Implementasi Antarmuka Awal**
 
-### Ditambahkan
-- Konsep produk QRIS Quick Access.
-- Pernyataan masalah dan tujuan produk.
-- Kebutuhan pengguna.
-- Kebutuhan fungsional.
-- Kebutuhan UX beserta prioritas.
-- User stories.
-- Alur awal pengguna.
-- Ruang lingkup dan batasan proyek.
+- Membuat struktur awal proyek menggunakan Next.js.
+- Mengembangkan halaman login.
+- Menambahkan elemen antarmuka PIN.
+- Menambahkan tombol akses QRIS pada halaman login.
+- Mengatur navigasi langsung menuju halaman QRIS tanpa login.
 
-### Catatan
-- PRD awal mengusulkan autentikasi sebelum pemindai QRIS dapat diakses.
-- Ketentuan tersebut diubah pada versi 0.2.0 setelah alur prototipe diperjelas.
+## Versi 0.3.0 - Pengembangan Fitur QRIS
+
+**Tahap: Implementasi Halaman Pemindaian**
+
+- Membuat halaman pemindaian QRIS.
+- Menambahkan simulasi proses pemindaian QRIS.
+- Menampilkan informasi merchant dan nominal transaksi contoh.
+- Menambahkan navigasi menuju halaman hasil transaksi.
+- Menyesuaikan tampilan halaman QRIS dengan tema antarmuka aplikasi.
+
+## Versi 0.4.0 - Pengembangan Halaman Hasil
+
+**Tahap: Implementasi Hasil Transaksi**
+
+- Membuat halaman hasil transaksi.
+- Menampilkan informasi merchant dan metode pembayaran.
+- Menambahkan status keberhasilan transaksi simulasi.
+- Menambahkan informasi bahwa transaksi tidak menggunakan pembayaran sungguhan.
+- Menambahkan navigasi kembali ke halaman login.
+
+## Versi 0.5.0 - Pengujian dan Penyempurnaan
+
+**Tahap: Pengujian Prototipe**
+
+- Menguji navigasi dari halaman login menuju QRIS.
+- Menguji simulasi pemindaian QRIS.
+- Menguji navigasi menuju halaman hasil transaksi.
+- Memeriksa konsistensi tampilan ant halaman.
+- Memperbaiki tampilan berdasarkan hasil pengujian.
+
+## Versi 0.6.0 - Persiapan Repositori
+
+**Tahap: Integrasi Source Code**
+
+- Menggabungkan source code aplikasi dengan repositori PRD-Only.
+- Mempertahankan dokumentasi README dan changelog.
+- Menyiapkan file konfigurasi proyek.
+- Melakukan pengujian ulang setelah integrasi.
+- Menyiapkan repositori untuk publikasi dan deployment.
