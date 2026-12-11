@@ -158,8 +158,3 @@ Alur utama prototipe telah diuji, mulai dari halaman masuk, akses langsung ke ha
 - Prototipe tidak terhubung dengan SeaBank, rekening bank, maupun sistem pembayaran QRIS sungguhan.
 - Status berhasil pada halaman hasil hanya menunjukkan hasil simulasi, bukan bukti pembayaran.
 
-### Tahapan Selanjutnya
-
-- Mendokumentasikan tampilan halaman masuk, pemindai QRIS, dan hasil simulasi.
-- Melengkapi dokumentasi pengujian alur utama.
-- Memastikan README dan changelog selalu sesuai dengan perkembangan proyek.
