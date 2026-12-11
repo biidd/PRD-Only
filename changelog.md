@@ -62,3 +62,11 @@ Seluruh perubahan penting pada proyek QRIS Quick Access dicatat berdasarkan taha
 - Menyiapkan file konfigurasi proyek.
 - Melakukan pengujian ulang setelah integrasi.
 - Menyiapkan repositori untuk publikasi dan deployment.
+
+  ## 0.7.0 - Dokumentasi Pengujian dan Deployment
+
+- Memperbarui status proyek setelah deployment ke Vercel.
+- Mendokumentasikan URL prototipe yang dapat diakses secara online.
+- Menambahkan hasil enam skenario pengujian fungsional dasar.
+- Memastikan alur akses QRIS tanpa login berjalan sesuai kebutuhan prototipe.
+- Memastikan navigasi kembali ke halaman masuk berfungsi.
