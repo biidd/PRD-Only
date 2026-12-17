@@ -144,7 +144,7 @@ Pemindai dan hasil transaksi dalam aplikasi ini hanya berupa simulasi. Prototipe
 Status saat ini: Source code prototipe telah dikonversi dari Next.js ke PHP (Native) (`index.php`, `qris.php`, `result.php`, `includes/layout.php`, dan `assets/styles.css`) untuk dijalankan di lingkungan lokal tanpa dependensi build Node.js.
 
 - **Repository GitHub:** https://github.com/biidd/PRD-Only
-- **URL Prototipe (versi Next.js sebelumnya):** https://qris-quick-access.vercel.app/
+- **URL Prototipe :** https://qrisquickaccessprdonly.infinityfreeapp.com/index.php
 
 Alur utama prototipe mencakup halaman masuk, akses langsung ke halaman QRIS tanpa login, simulasi pemindaian, hingga halaman hasil simulasi.
 
