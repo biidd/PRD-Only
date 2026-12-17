@@ -2,10 +2,10 @@
 
 **Jenis Proyek:** PRD Only  
 **Produk:** Prototipe Aplikasi Web  
-**Status:** Prototipe telah di-deploy dan dapat diakses secara online  
-**Framework:** Next.js  
-**Bahasa Pemrograman:** TypeScript  
-**Styling:** Tailwind CSS
+**Status:** Pengembangan prototipe lokal (PHP Native)  
+**Framework:** PHP (Native)  
+**Bahasa Pemrograman:** PHP, HTML, JavaScript  
+**Styling:** Tailwind CSS (CSS terkompilasi)
 
 ## 1. Gambaran Umum Produk
 
@@ -126,12 +126,10 @@ Prototipe dianggap memenuhi kebutuhan fungsional apabila:
 
 ## 13. Teknologi yang Digunakan
 
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
+- PHP
+- HTML dan JavaScript
+- Tailwind CSS (CSS terkompilasi)
 - Git dan GitHub
-- Vercel untuk deployment
 
 ## 14. Dasar Penelitian dan Keterbatasan
 
@@ -143,12 +141,12 @@ Pemindai dan hasil transaksi dalam aplikasi ini hanya berupa simulasi. Prototipe
 
 ## 15. Status Proyek
 
-Status saat ini: Source code prototipe telah diunggah ke repository GitHub dan aplikasi telah berhasil melalui proses build produksi. Prototipe juga telah di-deploy ke Vercel dan dapat diakses secara online melalui tautan berikut:
+Status saat ini: Source code prototipe telah dikonversi dari Next.js ke PHP (Native) (`index.php`, `qris.php`, `result.php`, `includes/layout.php`, dan `assets/styles.css`) untuk dijalankan di lingkungan lokal tanpa dependensi build Node.js.
 
-- **URL Prototipe:** https://qris-quick-access.vercel.app/
 - **Repository GitHub:** https://github.com/biidd/PRD-Only
+- **URL Prototipe (versi Next.js sebelumnya):** https://qris-quick-access.vercel.app/
 
-Alur utama prototipe telah diuji, mulai dari halaman masuk, akses langsung ke halaman QRIS tanpa login, simulasi pemindaian, hingga halaman hasil simulasi.
+Alur utama prototipe mencakup halaman masuk, akses langsung ke halaman QRIS tanpa login, simulasi pemindaian, hingga halaman hasil simulasi.
 
 ### Batasan Implementasi
 
@@ -158,11 +156,9 @@ Alur utama prototipe telah diuji, mulai dari halaman masuk, akses langsung ke ha
 - Prototipe tidak terhubung dengan SeaBank, rekening bank, maupun sistem pembayaran QRIS sungguhan.
 - Status berhasil pada halaman hasil hanya menunjukkan hasil simulasi, bukan bukti pembayaran.
 
-
-
 ## 16. Pengujian Fungsional Dasar
 
-Pengujian fungsional dasar dilakukan pada prototipe yang telah di-deploy untuk memeriksa alur utama pengguna. Pengujian ini didasarkan pada pemeriksaan langsung terhadap antarmuka dan interaksi prototipe.
+Pengujian fungsional dasar berikut dilakukan pada prototipe versi Next.js yang sebelumnya telah di-deploy untuk memeriksa alur utama pengguna. Pengujian ini didasarkan pada pemeriksaan langsung terhadap antarmuka dan interaksi prototipe.
 
 | ID | Skenario Pengujian | Hasil yang Diharapkan | Hasil Pengujian | Status |
 |---|---|---|---|---|

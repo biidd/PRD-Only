@@ -63,10 +63,19 @@ Seluruh perubahan penting pada proyek QRIS Quick Access dicatat berdasarkan taha
 - Melakukan pengujian ulang setelah integrasi.
 - Menyiapkan repositori untuk publikasi dan deployment.
 
-  ## 0.7.0 - Dokumentasi Pengujian dan Deployment
+## Versi 0.7.0 - Dokumentasi Pengujian dan Deployment
 
 - Memperbarui status proyek setelah deployment ke Vercel.
 - Mendokumentasikan URL prototipe yang dapat diakses secara online.
 - Menambahkan hasil enam skenario pengujian fungsional dasar.
 - Memastikan alur akses QRIS tanpa login berjalan sesuai kebutuhan prototipe.
 - Memastikan navigasi kembali ke halaman masuk berfungsi.
+
+## Versi 0.8.0 - Konversi ke PHP
+
+**Tahap: Migrasi ke PHP Native**
+
+- Mengonversi implementasi antarmuka dari Next.js (`src/app/page.tsx`, `src/app/qris/page.tsx`, `src/app/result/page.tsx`) menjadi PHP (`index.php`, `qris.php`, `result.php`, dan `includes/layout.php`) tanpa mengubah bentuk UI, tata letak, warna, maupun alur interaksi.
+- Mengekstrak stylesheet Tailwind CSS terkompilasi ke `assets/styles.css` agar tampilan antarmuka tetap identik tanpa dependensi build Node.js.
+- Menghapus file konfigurasi dan source code Next.js (`src/`, `public/`, `package.json`, `package-lock.json`, `next.config.ts`, `tsconfig.json`, `eslint.config.mjs`, `AGENTS.md`).
+- Memperbarui dokumentasi proyek untuk mencerminkan penggunaan PHP Native dan struktur file terbaru.
